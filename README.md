@@ -1,6 +1,6 @@
 # Poter Releases
 
-Poter 桌面版发布仓库。主仓库: <https://github.com/big-tengu/Poter-v2>
+Poter 桌面版 —— 隐私优先的去中心化资源工具(匿名下载 + deWeb 站点 + P2P 聊天)的版本发布仓库。
 
 每个版本包含:
 
